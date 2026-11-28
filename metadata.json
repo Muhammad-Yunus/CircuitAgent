@@ -1,0 +1,6 @@
+{
+  "name": "AetherBoard Studio",
+  "description": "AI-powered KiCad PCB schematic, Edge.Cuts autorouting, 3D stack-up, and circuit analysis studio with PostgreSQL DrizzleORM and RustFS storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

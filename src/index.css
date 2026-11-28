@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Soft Pastel Light Theme Surfaces */
+    --bg-canvas: #f7f8fc;
+    --bg-surface: #ffffff;
+    --bg-subtle: #eff2f9;
+    --border-hairline: #e2e6f2;
+    --text-primary: #1a2033;
+    --text-secondary: #535c75;
+    --text-muted: #7b849e;
+
+    /* Soft Pastel Accents */
+    --accent-periwinkle: #5c76e0;
+    --accent-mint: #379c7d;
+    --accent-coral: #d9785f;
+    --accent-amber: #c9912b;
+    --accent-lilac: #8269c9;
+  }
+
+  .dark {
+    /* Soft Pastel Dark Blueprint Theme Surfaces */
+    --bg-canvas: #0b101b;
+    --bg-surface: #131a2a;
+    --bg-subtle: #1a2337;
+    --border-hairline: #232e46;
+    --text-primary: #edf1fb;
+    --text-secondary: #a7b3cf;
+    --text-muted: #7684a3;
+
+    /* Luminous Soft Pastel Accents for Dark Mode */
+    --accent-periwinkle: #8ea5ff;
+    --accent-mint: #74d9b8;
+    --accent-coral: #f4a48e;
+    --accent-amber: #f0c975;
+    --accent-lilac: #bfa8ff;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 140, 168, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 140, 168, 0.45);
+}
